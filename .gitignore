@@ -2,3 +2,4 @@
 backup
 backup.dSYM/
 backup_files/
+.gitignore.save
